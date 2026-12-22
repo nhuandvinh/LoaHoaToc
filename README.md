@@ -5,7 +5,7 @@ BigSeller chuyển đơn sang "Đang giao hàng", tức là shipper đã lấy h
 
 - Đăng nhập BigSeller ngay trong app (app không lưu mật khẩu, chỉ giữ phiên đăng nhập như trình duyệt).
 - Chạy nền: cứ 30 giây quét BigSeller một lần, và cứ 5 giây hỏi lại riêng các đơn hoả tốc đang chờ shipper (bản 1.2), nên đơn vừa được lấy là đọc loa sau vài giây; chỉ **đọc** dữ liệu, không sửa đơn.
-- Đọc bằng giọng tiếng Việt của điện thoại (nếu có) hoặc giọng có sẵn trong app. Từ bản 1.9 câu đọc là "Đơn, …, đã được lấy hàng." (bỏ chữ "hoả tốc"); chữ cái đọc theo tên tiếng Anh: ây, bi, xi, đi, i, ép, di, ết chờ, ai, giây, cây, eo, em, en, âu, pi, kiu, a, ét, ti, iu, vi, đắp bờ liu, ích, oai, dét; chữ số đọc tiếng Việt.
+- Đọc bằng giọng tiếng Việt của điện thoại (nếu có) hoặc giọng có sẵn trong app. Từ bản 2.0: giọng có sẵn là Mỹ Duyên (nữ miền Nam, làm bằng VieNeu-TTS, giấy phép Apache-2.0); câu đọc "Đơn hoả tốc …, đã lấy hàng."; chữ cái: A Ay, B Bi, C Xi, D Đi, E E, F Ép, G Gờ, H Hắt, I I, J Giây, K Ca, L Eo, M Em, N En, O Ô, P Pi, Q Quy, R A, S Ét, T Ti, U Du, V Vi, W Đắp du, X Éx, Y i dài, Z Zét; chữ số đọc tiếng Việt.
 - Từ bản 1.7: danh sách đơn đang chờ có nút lọc theo đơn vị vận chuyển (Tất cả hoặc 1 hãng, kèm số đơn) và ô tìm mã đơn.
 - Từ bản 1.7.2: tên hãng theo hãng mà sàn đang ghi cho đơn (TikTok có lúc đổi hãng giữa chừng, "Đơn vị vận chuyển" của BigSeller vẫn giữ hãng ban đầu). Nút lọc gom theo tên hãng đó.
 - Từ bản 1.8: đơn hoả tốc TikTok đang Chờ lấy hàng được nhờ BigSeller đồng bộ lại 20 giây/lần (như nút "Đồng bộ đơn hàng"), để loa báo sớm hơn. Tắt được trong Cài đặt.
