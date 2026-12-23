@@ -12,6 +12,7 @@ BigSeller chuyển đơn sang "Đang giao hàng", tức là shipper đã lấy h
 - Từ bản 2.0.1: chữ D đọc "Đê", T đọc "Tê", U đọc "U", J ("Giây") đọc rõ âm "gi" hơn; các ký tự trong mã đọc cách đều nhau (bỏ ngắt sau mỗi 3 ký tự — mã 4 ký tự như 1D50 không còn bị tách "1D5 … 0").
 - Từ bản 2.0.2: chữ cái đọc theo bảng mới: A "A", B "Bê", C "Xê", L "Lờ", M "Mờ", N "Nờ", R "Rờ", V "Vê" (các chữ khác giữ như 2.0.1).
 - Từ bản 2.0.3: chữ J đọc "Giê" như chữ J tiếng Anh (âm đầu bật rõ; giọng Nam đọc "giây" nghe thành "dây").
+- Từ bản 2.0.4 (sau khi BigSeller cập nhật web 23/12, các lệnh vẫn như cũ): đơn hoả tốc TikTok Chờ lấy hàng được đồng bộ 10 giây/lần; BigSeller cập nhật trạng thái 1–4 giây sau đồng bộ nên app hỏi lại ~3 giây sau mỗi lần đồng bộ; TikTok từ chối 1 đơn (đồng bộ dày quá) thì chỉ chờ riêng đơn đó 20 giây rồi thử lại, không còn nghỉ cả 5 phút; chỉ nghỉ 5 phút khi lỗi mạng 3 lượt liền.
 - Từ bản 1.4: loa kêu theo **âm lượng thông báo** của máy (đổi được sang Nhạc hoặc Báo thức trong Cài đặt) và được tăng âm cho to nhất (lọc trầm, nhấn dải giọng, nén, chặn đỉnh).
 
 **Tải APK:** mục *Releases* bên phải → bản mới nhất → `LoaHoaToc.apk`.
